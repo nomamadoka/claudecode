@@ -1,0 +1,14 @@
+[project]
+name = "claude-agent-sample"
+version = "0.1.0"
+description = "Claude Agent SDK サンプルプロジェクト"
+requires-python = ">=3.10"
+dependencies = [
+    "claude-agent-sdk",
+    "python-dotenv",
+]
+
+[project.scripts]
+simple-agent = "agents.simple_agent:main"
+tool-agent = "agents.tool_agent:main"
+chat-agent = "agents.chat_agent:main"
